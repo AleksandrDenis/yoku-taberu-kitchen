@@ -1,3 +1,37 @@
+# Yoku Taberu Kitchen · Edition 2
+
+**Japanese home cooking, reimagined as an interactive cooking-school portfolio.**
+
+[Open the live website](https://aleksandrdenis.github.io/yoku-taberu-kitchen/)
+
+Yoku Taberu means “eat well”. The redesign retains the purpose of Denis Kudriavcev’s original Code Institute project: learning Japanese cooking from home, with sauce making and sushi making as its two signature courses.
+
+## Experience
+
+- **Home:** warm rice-paper palette, vermilion and deep green accents, editorial photography and typography, responsive navigation and clear paths into classes, recipes and the planner.
+- **Classes:** the original 2-week / 4-lesson sauce course and 4-week / 8-lesson sushi course, enriched with illustrative lesson outlines and preselected planner links.
+- **Recipe studio:** six original practice recipes; search by ingredient or name, category and saved filters, adjustable 1–8 servings, checked ingredients and an accessible recipe dialog.
+- **My cooking plan:** select a course, starting date and twice-weekly practice pattern. Generate a schedule, check off lessons, save progress locally, download a text schedule or clear the plan.
+- **Privacy:** portfolio demonstration only. No account, payment, real schedule, booking, email submission or analytics. The original form incorrectly submitted personal data via GET to a static confirmation page; it has been replaced with a genuinely functional local planner. Original #about, #classes, #contact and confirmation.html links remain valid.
+- **Accessibility:** keyboard navigation, responsive layouts, visible focus, native dialog and details controls, labelled form inputs, status messages, reduced motion; no third-party font or script dependency.
+
+## Run locally
+
+Serve the repository root with any static web server, e.g. `python3 -m http.server 8000`, then open `http://localhost:8000`. The site runs without a build step.
+
+Automated tests: `node --test tests/*.test.js`. Coverage includes calendar logic across year boundaries, serving scaling, recipe filters, data validation and progress state. Original photographic assets are preserved. No new external photo sources. Browser-tested recipe search/filter, saved recipe persistence, ingredient scaling (150 g to 300 g), ingredient checkbox, course deep link, eight-lesson weekend schedule across New Year, completion, save/reload, download and clear. Tested the 390 px-wide mobile viewport with the navigation and recipe-list layout; no horizontal overflow.
+
+## Deployment
+
+Published via GitHub Pages from the main branch and root directory. All pages use relative links, so the project works under its GitHub Pages subpath.
+
+## Project history and credits
+
+Original edition: [source at a3a5eea](https://github.com/AleksandrDenis/yoku-taberu-kitchen/tree/a3a5eea02c02c305f559b1131edd7a4e75e69bbf). Original images, wireframes, screenshots and historical README remain available in the Git history and the appendix below. The current images retain original project credits (iStock and Pexels). Recipe text and lesson outlines are newly written sample content, not a real school syllabus. Food illustrations use typography and simple original design elements. No actual chef endorsements, operational contact details or booking promises.
+
+<details>
+<summary>Original project documentation (historical)</summary>
+
 # Yoku Taberu Kitchen <a name="top"></a>
 
 The Yoku Taberu Kitchen website is a landing page for users who are looking to learn how to cook Japanese cuisine and perfect existing skills.
@@ -182,3 +216,5 @@ Special thank you to Sarah Taylor with helping to write text for the page and my
  
  
               
+
+</details>
